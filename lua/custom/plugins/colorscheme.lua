@@ -22,4 +22,5 @@ return {
       vim.cmd [[colorscheme tokyodark]]
     end,
   },
+  { 'projekt0n/github-nvim-theme', name = 'github-theme' },
 }

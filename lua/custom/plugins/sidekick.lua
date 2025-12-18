@@ -2,6 +2,7 @@ return {
   'folke/sidekick.nvim',
   opts = {
     -- add any options here
+    disabled = true,
     nes = { enabled = true },
     cli = {
       mux = {
